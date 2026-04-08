@@ -16,7 +16,7 @@ app.get('/', (req, res) => {
 });
 
 // --- 2. PROXY CONFIGURATION ---
-const pythonUrl = process.env.PYTHON_SERVICE_URL || 'https://campus-bot-python.onrender.com';
+const pythonUrl = process.env.PYTHON_SERVICE_URL || 'https://campus-bot-python.onrender.com' || "https://campus-bot-python.onrender.com";
 
 app.use(createProxyMiddleware({
     target: pythonUrl,
