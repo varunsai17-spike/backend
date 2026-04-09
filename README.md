@@ -1,4 +1,4 @@
-# CampusMate – AI-Powered Institutional Assistant and Student Utility Platform
+# CampusMate – AI-Powered College Campus information chatbot
 
 🔗 Live Application: https://campus-mate-frontend.vercel.app/
 
